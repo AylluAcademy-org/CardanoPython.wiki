@@ -33,7 +33,7 @@ _NOTE: There can be difference between the elements from main and dev. The curre
 << The cardano-node is the top-level repository for the node, which also aggregates components from other packages: consensus, ledger and networking, configurations, CLI, and logging and monitoring. >> 
 
 
-You can find our example installation steps at [Cardano Node Installation](###cardano-node-installation)
+You can find our example installation steps at [Cardano Node Installation](#cardano-node-installation)
 
 ## Python
 1. You can find pip dependencies at our [repository](https://github.com/AylluAcademy-org/CardanoPython/blob/main/requirements.txt)
